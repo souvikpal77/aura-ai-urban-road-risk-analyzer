@@ -1,0 +1,51 @@
+{
+  "id": "scenario_safe",
+  "code": "SCENARIO 01",
+  "name": "Safe Crossing",
+  "shortLabel": "Safe Crossing",
+  "expectedClassification": "LOW",
+  "locationLabel": "Corridor B · Signalized Crosswalk",
+  "peakPeriod": "10:00–12:00",
+  "durationSeconds": 8.0,
+  "pixelsPerMeter": 26,
+  "roadLayout": "corridor_crossing",
+  "description": "Two-wheeler decelerates early ahead of the stop line while pedestrian completes crossing with wide spatial clearance.",
+  "isDemoScenario": true,
+  "actors": [
+    {
+      "trackId": "PED-04",
+      "category": "Pedestrian",
+      "confidence": 0.96,
+      "bbox": { "width": 22, "height": 24 },
+      "keyframes": [
+        { "t": 0.0, "x": 510, "y": 385 },
+        { "t": 2.5, "x": 510, "y": 260 },
+        { "t": 5.0, "x": 510, "y": 145 },
+        { "t": 8.0, "x": 510, "y": 115 }
+      ]
+    },
+    {
+      "trackId": "2W-11",
+      "category": "Two-wheeler",
+      "confidence": 0.93,
+      "bbox": { "width": 44, "height": 24 },
+      "keyframes": [
+        { "t": 0.0, "x": 140, "y": 262 },
+        { "t": 2.0, "x": 260, "y": 262 },
+        { "t": 5.8, "x": 264, "y": 262 },
+        { "t": 8.0, "x": 420, "y": 262 }
+      ]
+    },
+    {
+      "trackId": "CAR-03",
+      "category": "Car",
+      "confidence": 0.95,
+      "bbox": { "width": 78, "height": 40 },
+      "keyframes": [
+        { "t": 0.0, "x": 890, "y": 382 },
+        { "t": 2.6, "x": 700, "y": 382 },
+        { "t": 8.0, "x": 692, "y": 382 }
+      ]
+    }
+  ]
+}

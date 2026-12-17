@@ -1,0 +1,6 @@
+{
+  "name": "AURA — AI Urban Road-risk Analyzer",
+  "description": "Proactive road-safety intelligence platform for detecting dangerous two-wheeler and pedestrian interactions before crashes occur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

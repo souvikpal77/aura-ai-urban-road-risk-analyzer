@@ -1,0 +1,64 @@
+{
+  "id": "scenario_moderate",
+  "code": "SCENARIO 02",
+  "name": "Moderate Interaction",
+  "shortLabel": "Moderate Interaction",
+  "expectedClassification": "MODERATE",
+  "locationLabel": "Junction C · Market Approach",
+  "peakPeriod": "16:00–18:00",
+  "durationSeconds": 8.0,
+  "pixelsPerMeter": 26,
+  "roadLayout": "urban_t_junction",
+  "description": "Two road users approach a shared urban junction with reduced safety margin while maintaining lateral clearance.",
+  "isDemoScenario": true,
+  "actors": [
+    {
+      "trackId": "PED-12",
+      "category": "Pedestrian",
+      "confidence": 0.92,
+      "bbox": { "width": 22, "height": 24 },
+      "keyframes": [
+        { "t": 0.0, "x": 520, "y": 468 },
+        { "t": 1.2, "x": 520, "y": 438 },
+        { "t": 3.4, "x": 520, "y": 374 },
+        { "t": 5.0, "x": 520, "y": 356 },
+        { "t": 8.0, "x": 520, "y": 240 }
+      ]
+    },
+    {
+      "trackId": "2W-19",
+      "category": "Two-wheeler",
+      "confidence": 0.90,
+      "bbox": { "width": 44, "height": 24 },
+      "keyframes": [
+        { "t": 0.0, "x": 95, "y": 270 },
+        { "t": 1.2, "x": 165, "y": 270 },
+        { "t": 3.4, "x": 405, "y": 270 },
+        { "t": 5.4, "x": 620, "y": 270 },
+        { "t": 8.0, "x": 830, "y": 270 }
+      ]
+    },
+    {
+      "trackId": "AUTO-06",
+      "category": "Auto-rickshaw",
+      "confidence": 0.89,
+      "bbox": { "width": 58, "height": 34 },
+      "keyframes": [
+        { "t": 0.0, "x": 900, "y": 392 },
+        { "t": 4.0, "x": 810, "y": 392 },
+        { "t": 8.0, "x": 760, "y": 392 }
+      ]
+    },
+    {
+      "trackId": "CYC-02",
+      "category": "Bicycle",
+      "confidence": 0.87,
+      "bbox": { "width": 38, "height": 20 },
+      "keyframes": [
+        { "t": 0.0, "x": 450, "y": 216 },
+        { "t": 4.0, "x": 740, "y": 216 },
+        { "t": 8.0, "x": 985, "y": 216 }
+      ]
+    }
+  ]
+}

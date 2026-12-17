@@ -1,0 +1,59 @@
+{
+  "id": "scenario_critical",
+  "code": "SCENARIO 03",
+  "name": "Critical Near-Miss",
+  "shortLabel": "Critical Near-Miss",
+  "expectedClassification": "CRITICAL",
+  "locationLabel": "Junction A · Northbound Crosswalk",
+  "peakPeriod": "17:00–19:00",
+  "durationSeconds": 8.0,
+  "pixelsPerMeter": 26,
+  "roadLayout": "four_way_crosswalk",
+  "description": "Pedestrian and two-wheeler trajectories converge on a shared crosswalk with shrinking safety margin before late evasive separation.",
+  "isDemoScenario": true,
+  "actors": [
+    {
+      "trackId": "PED-17",
+      "category": "Pedestrian",
+      "confidence": 0.94,
+      "bbox": { "width": 22, "height": 24 },
+      "keyframes": [
+        { "t": 0.0, "x": 540, "y": 442 },
+        { "t": 0.8, "x": 540, "y": 414 },
+        { "t": 1.8, "x": 540, "y": 374 },
+        { "t": 2.8, "x": 540, "y": 334 },
+        { "t": 3.8, "x": 540, "y": 294 },
+        { "t": 5.2, "x": 540, "y": 250 },
+        { "t": 8.0, "x": 540, "y": 155 }
+      ]
+    },
+    {
+      "trackId": "2W-24",
+      "category": "Two-wheeler",
+      "confidence": 0.91,
+      "bbox": { "width": 46, "height": 24 },
+      "keyframes": [
+        { "t": 0.0, "x": 45, "y": 292 },
+        { "t": 0.8, "x": 88, "y": 292 },
+        { "t": 1.8, "x": 168, "y": 292 },
+        { "t": 2.8, "x": 318, "y": 292 },
+        { "t": 3.8, "x": 502, "y": 292 },
+        { "t": 4.9, "x": 612, "y": 328 },
+        { "t": 6.4, "x": 785, "y": 308 },
+        { "t": 8.0, "x": 945, "y": 302 }
+      ]
+    },
+    {
+      "trackId": "CAR-08",
+      "category": "Car",
+      "confidence": 0.95,
+      "bbox": { "width": 78, "height": 40 },
+      "keyframes": [
+        { "t": 0.0, "x": 890, "y": 368 },
+        { "t": 3.5, "x": 700, "y": 368 },
+        { "t": 5.5, "x": 680, "y": 368 },
+        { "t": 8.0, "x": 540, "y": 368 }
+      ]
+    }
+  ]
+}
